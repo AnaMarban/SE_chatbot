@@ -1,0 +1,123 @@
+{
+ "intents":[
+
+{
+"id":"proposicion",
+"patterns":[
+"que es una proposicion",
+"definicion de proposicion",
+"proposicion en logica"
+],
+"answer":"Una proposición es un enunciado que puede ser verdadero o falso, pero no ambos al mismo tiempo."
+},
+
+{
+"id":"negacion",
+"patterns":[
+"que es negacion",
+"negacion logica",
+"operador negacion"
+],
+"answer":"La negación es un operador lógico que cambia el valor de verdad de una proposición. Si P es verdadera entonces ¬P es falsa."
+},
+
+{
+"id":"conjuncion",
+"patterns":[
+"que es conjuncion",
+"operador and",
+"p y q"
+],
+"answer":"La conjunción (P ∧ Q) es verdadera solamente cuando ambas proposiciones son verdaderas."
+},
+
+{
+"id":"disyuncion",
+"patterns":[
+"que es disyuncion",
+"operador or",
+"p o q"
+],
+"answer":"La disyunción (P ∨ Q) es verdadera cuando al menos una de las proposiciones es verdadera."
+},
+
+{
+"id":"implicacion",
+"patterns":[
+"que es implicacion",
+"operador entonces",
+"p implica q"
+],
+"answer":"La implicación (P → Q) representa una relación lógica donde si P es verdadera entonces Q debe ser verdadera."
+},
+
+{
+"id":"tabla_verdad",
+"patterns":[
+"que es tabla de verdad",
+"como hacer tabla de verdad"
+],
+"answer":"Una tabla de verdad muestra todos los posibles valores de verdad de una expresión lógica dependiendo de las combinaciones de sus proposiciones."
+},
+
+{
+"id":"tautologia",
+"patterns":[
+"que es tautologia",
+"definicion tautologia"
+],
+"answer":"Una tautología es una expresión lógica que siempre es verdadera sin importar los valores de sus variables."
+},
+
+{
+"id":"contradiccion",
+"patterns":[
+"que es contradiccion"
+],
+"answer":"Una contradicción es una expresión lógica que siempre es falsa sin importar los valores de sus variables."
+},
+
+{
+"id":"sistema_experto",
+"patterns":[
+"que es un sistema experto",
+"definicion sistema experto"
+],
+"answer":" ."
+},
+
+{
+"id":"motor_inferencia",
+"patterns":[
+"que es motor de inferencia"
+],
+"answer":"El motor de inferencia es el componente de un sistema experto que aplica las reglas de la base de conocimiento para obtener conclusiones."
+},
+
+{
+"id":"kruskal",
+"patterns":[
+"que es kruskal",
+"algoritmo kruskal"
+],
+"answer":"Kruskal es un algoritmo que encuentra el árbol de expansión mínima conectando todos los nodos con el menor costo posible sin formar ciclos."
+},
+
+{
+"id":"prim",
+"patterns":[
+"que es prim"
+],
+"answer":"Prim es un algoritmo que encuentra el árbol de expansión mínima empezando desde un nodo inicial y agregando la arista de menor peso que conecta un nuevo nodo."
+},
+
+{
+"id":"diferencia_prim_kruskal",
+"patterns":[
+"diferencia entre prim y kruskal"
+],
+"answer":"Kruskal ordena las aristas por peso y agrega las más baratas evitando ciclos. Prim comienza desde un nodo inicial y va expandiendo el árbol agregando la arista mínima."
+}
+
+]
+}
